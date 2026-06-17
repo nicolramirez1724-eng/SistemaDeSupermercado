@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🛒 Carrito de Compras</h1>
+
+        <section>
+            <h2>Productos</h2>
+            <div id="productosLista" class="productos-grid"></div>
+        </section>
+
+        <section>
+            <h2>Carrito</h2>
+            <div id="carritoLista" class="carrito-items"></div>
+
+            <div class="totales">
+                <p>Total de productos: <span id="totalCantidad">0</span></p>
+                <p>Total a pagar: $<span id="totalPrecio">0</span></p>
+            </div>
+
+            <button id="limpiarCarrito">Limpiar Carrito</button>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
